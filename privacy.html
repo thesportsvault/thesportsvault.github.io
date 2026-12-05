@@ -10,7 +10,7 @@
 <main>
 <p class="nav"><a href="index.html">The Sports Vault</a> · <a href="terms.html">Terms of Service</a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective December 4, 2026</p>
+<p class="meta">Effective December 5, 2026</p>
 
 <p>This policy covers <strong>The Sports Vault Uploader</strong> ("the app"), a private tool run by the owner of the
 YouTube channel The Sports Vault (<a href="https://www.youtube.com/@TheSportsVault-12">@TheSportsVault-12</a>).
@@ -25,23 +25,39 @@ the channel owner signs in to it.</p>
 <h2>Information the app accesses</h2>
 <ul>
   <li><strong>Google account authorization.</strong> When the channel owner signs in with Google, the app receives an
-  OAuth token with the <code>youtube.upload</code> permission. It uses this token only to upload videos to the owner's own channel.</li>
-  <li><strong>Public YouTube data.</strong> The app reads public information about videos (titles, view, like and comment counts)
-  through the YouTube Data API to see which sports videos are performing well. It does not access any private data of other users.</li>
+  OAuth token for the owner's own channel with these permissions: <code>youtube.upload</code>, <code>youtube.force-ssl</code>
+  (manage the owner's videos, captions, playlists and comments) and <code>yt-analytics.readonly</code> (view the owner's channel
+  analytics). The token is used only to manage the owner's own channel, as described below.</li>
+  <li><strong>The owner's videos.</strong> The app uploads the owner's original videos and updates their titles, descriptions,
+  tags, captions, playlists, publish time and privacy. It may delete one of the owner's own videos to correct an error.</li>
+  <li><strong>Comments on the owner's videos.</strong> The app reads public comments posted on the channel's own videos
+  (comment text and the commenter's public display name) in order to reply to viewers and to hold or hide spam and abusive comments.
+  It does not read comments on other channels and does not contact commenters outside YouTube.</li>
+  <li><strong>The owner's channel analytics.</strong> The app reads aggregate analytics for the owner's own channel (for example views,
+  watch time and audience retention) through the YouTube Analytics API to decide which topics and formats to make next.
+  Analytics are aggregated and do not identify individual viewers.</li>
+  <li><strong>Public YouTube data.</strong> The app reads public information about videos and channels (titles, view, like,
+  comment and subscriber counts) through the YouTube Data API to see which sports videos are performing well.
+  It does not access any private data of other users.</li>
 </ul>
-<p>The app does not collect information from viewers of the channel, and it does not use cookies, tracking or advertising identifiers.</p>
+<p>The app does not use cookies, tracking or advertising identifiers, and it does not collect information from viewers
+beyond the public comments they post on the channel's own videos.</p>
 
 <h2>How information is used and stored</h2>
 <ul>
-  <li>The OAuth token and a log of uploaded videos are stored only on the channel owner's own computer.</li>
-  <li>Public video statistics are stored locally to plan future videos, and are refreshed or deleted within 30 days.</li>
+  <li>The OAuth token and a log of the channel's own uploads are stored only on the channel owner's own computer.</li>
+  <li>Public video statistics, comment data and channel analytics are stored locally only as long as needed and are
+  refreshed or deleted within 30 days.</li>
+  <li>Replies posted by the app are written for the specific comment, are limited in number, and follow YouTube's
+  spam and community policies.</li>
   <li>No data is sold, rented or shared with third parties, and none is used for advertising.</li>
 </ul>
 
 <h2>Revoking access</h2>
 <p>You can revoke the app's access to your Google account at any time on the
 <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>.
-Deleting the local token file also stops the app from uploading.</p>
+Deleting the local token file also stops the app from accessing the channel. To ask for comment data about you
+to be deleted, email the address below.</p>
 
 <h2>Children</h2>
 <p>The app is not directed to children under 13 and does not knowingly collect information from them.</p>
